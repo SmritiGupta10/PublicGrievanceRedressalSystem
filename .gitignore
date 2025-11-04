@@ -8,9 +8,16 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+backend/node_modules
 dist
 dist-ssr
 *.local
+
+# Database
+backend/pgrs_database.db
+backend/uploads/*.jpg
+backend/uploads/*.png
+backend/uploads/*.jpeg
 
 # Editor directories and files
 .vscode/*
